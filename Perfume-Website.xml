@@ -19,18 +19,11 @@
       html, body { margin:0; min-height:100%; padding:0; }
       body { overflow-x:hidden; }
       #root { min-height:100vh; }
-      .blogger-template-slot { display:none !important; }
     ]]></b:skin>
   </head>
   <body>
-    <b:section class='main' id='main' maxwidgets='1' showaddelement='no'>
-      <b:widget id='HTML1' locked='true' title='The PROUD Perfume Website' type='HTML' version='2'>
-        <b:widget-settings>
-          <b:widget-setting name='content'><![CDATA[<div id="root"></div>]]></b:widget-setting>
-        </b:widget-settings>
-        <b:includable id='main'><data:content/></b:includable>
-      </b:widget>
-    </b:section>
+    <div id='root'></div>
+    <b:section class='main' id='main' maxwidgets='1' showaddelement='no'></b:section>
     <script crossorigin='anonymous' src='https://reddyaiads-cloud.github.io/perfume/assets/index-NlMkoGxN.js' type='module'></script>
   </body>
 </html>
